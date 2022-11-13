@@ -1,4 +1,1 @@
-# Pacific Battle!
-## Player's Manual
-
-### Table of Contents
+- [Link](url)
