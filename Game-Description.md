@@ -22,7 +22,7 @@
 - Order of Appearance Charts
 
 ### Basic Gameplay
-- Sequence
-  -- Movement
-  -- Combat
-  -- End of Turn
+- Sequence  
+  -- Movement  
+  -- Combat  
+  -- End of Turn  
