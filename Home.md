@@ -1,1 +1,1 @@
-Welcome to the PacificBattle wiki!
+# Pacific Battle Help
